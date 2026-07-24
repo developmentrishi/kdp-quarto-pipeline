@@ -1,0 +1,23 @@
+\usepackage{ebgaramond}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\setcounter{tocdepth}{1}
+\fancyhf{} 
+\fancyfoot[C]{\thepage} 
+\renewcommand{\headrulewidth}{0pt} 
+\fancypagestyle{plain}{ 
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\Huge} 
+  {\chaptertitlename\ \thechapter} 
+  {0pt} 
+  {\Huge}
+\usepackage{etoolbox}
+\makeatletter
+\renewcommand{\title}[1]{\def\@title{\fontsize{42}{50}\selectfont \textbf{#1}}}
+\newcommand{\subtitle}[1]{\apptocmd{\@title}{\par \vspace{1.5cm} \fontsize{24}{28}\selectfont #1 \par}{}{}}
+\makeatother

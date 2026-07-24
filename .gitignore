@@ -1,0 +1,15 @@
+# Quarto internal caches and intermediate build directories
+.quarto/
+_book/
+
+# macOS system files
+.DS_Store
+
+# Intermediate LaTeX build logs and cache files
+*.log
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

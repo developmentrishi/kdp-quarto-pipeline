@@ -1,0 +1,9 @@
+# Dedication {.unnumbered}
+
+Write a dedication message here.
+
+It could be in multiple paragraphs also.
+
+```{=latex}
+\cleardoublepage
+\tableofcontents

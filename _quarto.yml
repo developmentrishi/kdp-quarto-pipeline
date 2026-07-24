@@ -1,0 +1,76 @@
+project:
+  type: book
+
+book:
+  title: "Book Title Goes Here"
+  subtitle: "Book Subtitle Goes Here"
+  author: "Author Name Goes Here"
+  output-file: "Book-Title-Goes-Here"
+  chapters: 
+    - index.qmd
+    - 00b-dedication.qmd      
+    - 00d-acknowledgement.qmd 
+    - 00e-book_introduction.qmd
+    - 01-00-part_1_introduction.qmd
+    - 01-01-chapter-one.qmd
+    - 01-02-chapter-two.qmd
+    - 02-00-part_2_introduction.qmd
+    - 02-03-chapter-three.qmd
+    - 02-04-chapter-four.qmd
+    - 02-05-chapter-five.qmd
+    - 02-06-chapter-six.qmd
+    - 02-07-chapter-seven.qmd
+    - 03-00-part_3_introduction.qmd
+    - 03-08-chapter-eight.qmd
+    - 03-09-chapter-nine.qmd
+    - 99-about.qmd            
+
+format:
+  pdf-paperback:
+    inherits: pdf
+    metadata:
+      is-paperback: true
+    toc: false 
+    pdf-engine: xelatex
+    documentclass: book
+    classoption:
+      - twoside
+      - openright
+    geometry:
+      - paperwidth=6in
+      - paperheight=9in
+      - inner=0.75in
+      - outer=0.6in
+      - top=0.7in
+      - bottom=0.8in
+    fontsize: 11pt
+    linestretch: 1.15
+    include-in-header: preamble.tex
+
+  pdf-hardcover:
+    inherits: pdf
+    metadata:
+      is-hardcover: true
+    toc: false 
+    pdf-engine: xelatex
+    documentclass: book
+    classoption:
+      - twoside
+      - openright
+    geometry:
+      - paperwidth=6in
+      - paperheight=9in
+      - inner=0.75in
+      - outer=0.6in
+      - top=0.7in
+      - bottom=0.8in
+    fontsize: 11pt
+    linestretch: 1.15
+    include-in-header: preamble.tex
+
+  epub:
+    toc: true
+    toc-title: "Table of Contents"
+    toc-depth: 2
+    metadata:
+      is-ebook: true

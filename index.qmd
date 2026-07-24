@@ -1,0 +1,19 @@
+# Copyright {.unnumbered}
+
+© YYYY 
+
+Author Name.
+
+All rights reserved.
+
+No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without express written permission from the publisher.
+
+Published by: [Publishing Company Name (if any)].
+
+::: {.content-visible when-meta="is-paperback"}
+ISBN: XXXXXXXXXX
+:::
+
+::: {.content-visible when-meta="is-hardcover"}
+ISBN: YYYYYYYYYY
+:::
