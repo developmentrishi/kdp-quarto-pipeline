@@ -1,6 +1,8 @@
 project:
   type: book
 
+lang: en # <-- ADD THIS LINE HERE TO LOCALIZE THE ENTIRE BOOK
+
 book:
   title: "Book Title Goes Here"
   subtitle: "Book Subtitle Goes Here"
@@ -76,7 +78,6 @@ format:
     filters:
       - dropcap.lua # <-- Added here
     toc: true
-    toc-title: "Table of Contents"
     toc-depth: 2
     metadata:
       is-ebook: true
