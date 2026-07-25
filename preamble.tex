@@ -21,3 +21,7 @@
 \renewcommand{\title}[1]{\def\@title{\fontsize{42}{50}\selectfont \textbf{#1}}}
 \newcommand{\subtitle}[1]{\apptocmd{\@title}{\par \vspace{1.5cm} \fontsize{24}{28}\selectfont #1 \par}{}{}}
 \makeatother
+% Drop Cap styling for chapter starts
+\usepackage{lettrine}
+\setcounter{DefaultLines}{2}
+\renewcommand{\DefaultFindent}{0.1em}

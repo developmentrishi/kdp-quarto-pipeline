@@ -1,0 +1,8 @@
+/* Ebook Drop Cap Styling */
+span.dropcap {
+  float: left;
+  font-size: 3em;
+  line-height: 0.8;
+  margin-right: 0.05em;
+  margin-bottom: -0.1em;
+}

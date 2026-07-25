@@ -30,6 +30,8 @@ format:
     inherits: pdf
     metadata:
       is-paperback: true
+    filters:
+      - dropcap.lua # <-- Added here
     toc: false 
     pdf-engine: xelatex
     documentclass: book
@@ -51,6 +53,8 @@ format:
     inherits: pdf
     metadata:
       is-hardcover: true
+    filters:
+      - dropcap.lua # <-- Added here
     toc: false 
     pdf-engine: xelatex
     documentclass: book
@@ -69,8 +73,11 @@ format:
     include-in-header: preamble.tex
 
   epub:
+    filters:
+      - dropcap.lua # <-- Added here
     toc: true
     toc-title: "Table of Contents"
     toc-depth: 2
     metadata:
       is-ebook: true
+    css: epub-style.css
